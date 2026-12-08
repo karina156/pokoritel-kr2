@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Заявка</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <p class="logo">ПОКОРИТЕЛЬ</p>
+            <nav class="site-nav">
+                <ul>
+                        <li><a href="./index.html">Главная</a></li>
+                        <li><a href="./catalog.html">Каталог</a></li>
+                        <li><a class="active" href="./form.html">Заявка</a></li>
+                        <li><a href="./program.html">Я и моя программа</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section grey">
+            <div class="wrap">
+                <div class="section-head">
+                    <h1>Заявка</h1>
+                    <p class="muted">Заполните форму, и мы посчитаем стоимость заказа и доставки.</p>
+                </div>
+
+                <div class="form-box">
+                    <form class="order-form" action="https://www.bing.com/search" method="get" target="_blank">
+                        <input type="hidden" name="q" value="заявка покоритель">
+
+                        <div class="field">
+                            <label for="customer_name">Имя</label>
+                            <input type="text" id="customer_name" name="customer_name" value="Иван Иванов">
+                        </div>
+                        <div class="field">
+                            <label for="customer_phone">Телефон</label>
+                            <input type="text" id="customer_phone" name="customer_phone" value="+7 900 000-00-00">
+                        </div>
+                        <div class="field">
+                            <label for="product">Материал</label>
+                            <input type="text" id="product" name="product" value="Фанера ФК 4/4">
+                        </div>
+                        <div class="field">
+                            <label for="sheets">Количество листов</label>
+                            <input type="number" id="sheets" name="sheets" value="10" min="1">
+                        </div>
+                        <div class="field">
+                            <label for="thickness_mm">Толщина, мм</label>
+                            <input type="number" id="thickness_mm" name="thickness_mm" value="18" min="3" max="30">
+                        </div>
+
+                        <fieldset class="field">
+                            <legend>Оплата</legend>
+                            <label class="radio"><input type="radio" name="payment" value="cash" checked> Наличные</label>
+                            <label class="radio"><input type="radio" name="payment" value="cashless"> Безналичный расчет</label>
+                        </fieldset>
+                        <fieldset class="field">
+                            <legend>Получение</legend>
+                            <label class="radio"><input type="radio" name="delivery" value="delivery" checked> Доставка</label>
+                            <label class="radio"><input type="radio" name="delivery" value="pickup"> Самовывоз</label>
+                        </fieldset>
+
+                        <div class="full">
+                            <button class="btn" type="submit">Отправить заявку</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>ПОКОРИТЕЛЬ</p>
+            <p class="muted">Учебный проект, Основы web-технологий, 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>

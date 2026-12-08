@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <p class="logo">ПОКОРИТЕЛЬ</p>
+            <nav class="site-nav">
+                <ul>
+                        <li><a href="./index.html">Главная</a></li>
+                        <li><a class="active" href="./catalog.html">Каталог</a></li>
+                        <li><a href="./form.html">Заявка</a></li>
+                        <li><a href="./program.html">Я и моя программа</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section grey">
+            <div class="wrap">
+                <div class="section-head">
+                    <h1>Каталог</h1>
+                    <p class="muted">Цены за лист при оплате наличными. Укажите количество листов и нажмите "В заявку".</p>
+                </div>
+
+                <form action="https://www.bing.com/search" target="_blank">
+                    <input type="hidden" name="q" value="заказ фанеры">
+
+                    <!-- сюда catalog.js вставит карточки из data/catalog.json -->
+                    <ul class="cards" id="node_for_insert"></ul>
+
+                    <input class="btn" type="submit" value="В заявку">
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>ПОКОРИТЕЛЬ</p>
+            <p class="muted">Учебный проект, Основы web-технологий, 2026</p>
+        </div>
+    </footer>
+
+    <script src="./js/catalog.js" defer></script>
+</body>
+
+</html>

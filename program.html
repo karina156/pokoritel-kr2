@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Я и моя программа</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <p class="logo">ПОКОРИТЕЛЬ</p>
+            <nav class="site-nav">
+                <ul>
+                        <li><a href="./index.html">Главная</a></li>
+                        <li><a href="./catalog.html">Каталог</a></li>
+                        <li><a href="./form.html">Заявка</a></li>
+                        <li><a class="active" href="./program.html">Я и моя программа</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section grey">
+            <div class="wrap">
+                <!-- эти элементы заполняет program.js из data/program.json -->
+                <h1 id="program-title">Я и моя образовательная программа</h1>
+                <div class="anchors" id="top_of_page">
+                    <a href="#about_program">О программе</a>
+                    <a href="#program_people">Участники программы</a>
+                </div>
+                <p class="muted" id="program-description"></p>
+
+                <h2 id="about_program">О программе</h2>
+                <p id="program-details"></p>
+                <p><a id="program-url" href="#" target="_blank">Сайт образовательной программы</a></p>
+
+                <a class="to-top" href="#top_of_page">к началу страницы</a>
+
+                <h2 id="program_people">Участники программы</h2>
+                <div class="people" id="people-list"></div>
+                <p><a class="to-top" href="#top_of_page">к началу страницы</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p>ПОКОРИТЕЛЬ</p>
+            <p class="muted">Учебный проект, Основы web-технологий, 2026</p>
+        </div>
+    </footer>
+
+    <script src="./js/program.js" defer></script>
+</body>
+
+</html>
