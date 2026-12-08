@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "title": "Фанера ФК калиброванная",
+    "vendor_code": "FK-44-1525",
+    "size": "1525x1525",
+    "grade": "4/4",
+    "thickness": "4-24 мм",
+    "price": 400,
+    "img": "./images/fk-calibrated.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Фанера ФК шлифованная",
+    "vendor_code": "FK-34-1525",
+    "size": "1525x1525",
+    "grade": "3/4",
+    "thickness": "3-21 мм",
+    "price": 350,
+    "img": "./images/fk-sanded.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Фанера ФСФ березовая",
+    "vendor_code": "FSF-44-3050",
+    "size": "1525x3050",
+    "grade": "4/4",
+    "thickness": "6-21 мм",
+    "price": 950,
+    "img": "./images/fsf-birch.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Фанера ФСФ влагостойкая",
+    "vendor_code": "FSF-44-2440",
+    "size": "1220x2440",
+    "grade": "4/4",
+    "thickness": "6-21 мм",
+    "price": 950,
+    "img": "./images/fsf-water.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Плита OSB-3 Kronospan / Kalevala",
+    "vendor_code": "OSB3-2500",
+    "size": "1220x2440, 1250x2500",
+    "grade": "OSB-3",
+    "thickness": "9-22 мм",
+    "price": 550,
+    "img": "./images/osb3.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Фанера ламинированная ФОФ",
+    "vendor_code": "FOF-11-2440",
+    "size": "1220x2440",
+    "grade": "1/1",
+    "thickness": "6-30 мм",
+    "price": 1650,
+    "img": "./images/fof.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Цементно-стружечная плита ЦСП",
+    "vendor_code": "CSP-3200",
+    "size": "1200x3200, 1250x3200",
+    "grade": "ЦСП",
+    "thickness": "10-20 мм",
+    "price": 1700,
+    "img": "./images/csp.jpg"
+  }
+]
